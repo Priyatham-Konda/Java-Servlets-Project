@@ -1,0 +1,13 @@
+C:\Projects\java_project\src\main\java\com\dataskate\model\Movie.java
+C:\Projects\java_project\src\main\java\com\dataskate\servlet\AddMovieServlet.java
+C:\Projects\java_project\src\main\java\com\dataskate\dao\MovieDAOImpl.java
+C:\Projects\java_project\src\main\java\com\dataskate\servlet\DeleteMovieServlet.java
+C:\Projects\java_project\src\main\java\com\dataskate\config\DatabaseConfig.java
+C:\Projects\java_project\src\main\java\com\dataskate\config\DatabaseInitializationListener.java
+C:\Projects\java_project\src\main\java\com\dataskate\Main.java
+C:\Projects\java_project\src\main\java\com\dataskate\dao\MovieDAO.java
+C:\Projects\java_project\src\main\java\com\dataskate\servlet\ListMoviesServlet.java
+C:\Projects\java_project\src\main\java\com\dataskate\servlet\EditMovieServlet.java
+C:\Projects\java_project\src\main\java\com\dataskate\servlet\MarkWatchedServlet.java
+C:\Projects\java_project\src\main\java\com\dataskate\filter\SecurityHeadersFilter.java
+C:\Projects\java_project\src\main\java\com\dataskate\servlet\DeleteWatchedMoviesServlet.java

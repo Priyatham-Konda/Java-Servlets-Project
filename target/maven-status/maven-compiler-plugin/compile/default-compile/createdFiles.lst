@@ -1,0 +1,13 @@
+com\dataskate\servlet\EditMovieServlet.class
+com\dataskate\config\DatabaseConfig.class
+com\dataskate\config\DatabaseInitializationListener.class
+com\dataskate\servlet\DeleteWatchedMoviesServlet.class
+com\dataskate\Main.class
+com\dataskate\model\Movie.class
+com\dataskate\dao\MovieDAOImpl.class
+com\dataskate\servlet\ListMoviesServlet.class
+com\dataskate\servlet\AddMovieServlet.class
+com\dataskate\servlet\DeleteMovieServlet.class
+com\dataskate\servlet\MarkWatchedServlet.class
+com\dataskate\filter\SecurityHeadersFilter.class
+com\dataskate\dao\MovieDAO.class
